@@ -1,0 +1,26 @@
+name: attach-apk
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/attach-apk.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the APK
+        run: |
+          curl -fsSL -o spotifit-android.apk "https://tmpfiles.org/dl/wWAsC8Hhih9r/spotifit-android.apk"
+          test "$(stat -c %s spotifit-android.apk)" -gt 1000000
+      - name: Check the sha256
+        run: echo "859755f14b794e13b2634828290752788e6b3e84fdb5d03d9332c06c8aa27d64  spotifit-android.apk" | sha256sum -c -
+      - name: Attach it to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload android-2.4.3 spotifit-android.apk --clobber --repo "$GITHUB_REPOSITORY"
