@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spotifit — Téléchargement</title>
+    <meta name="description" content="Télécharge Spotifit pour Android. L'application se met à jour toute seule." />
+    <style>
+      :root {
+        --bg: #08080b;
+        --panel: #121218;
+        --line: #24242e;
+        --text: #f4f4f6;
+        --muted: #9a9aa8;
+        --accent: #1ed760;
+        --accent-ink: #04150a;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background: radial-gradient(900px 500px at 50% -10%, #17301f 0%, var(--bg) 60%);
+        color: var(--text);
+        font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        min-height: 100vh;
+      }
+
+      main { max-width: 720px; margin: 0 auto; padding: 56px 20px 72px; }
+
+      header { display: flex; align-items: center; gap: 14px; }
+      header svg { flex: none; }
+
+      h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+
+      .tagline { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
+
+      .card {
+        margin-top: 32px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px;
+      }
+
+      .card h2 { margin: 0 0 4px; font-size: 18px; }
+
+      .meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+
+      .button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 15px 18px;
+        border-radius: 12px;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-size: 16px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: filter 0.15s ease;
+      }
+
+      .button:hover { filter: brightness(1.08); }
+      .button:focus-visible { outline: 3px solid #7ff0a6; outline-offset: 3px; }
+
+      .sum {
+        margin: 16px 0 0;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        color: var(--muted);
+        word-break: break-all;
+      }
+
+      h3 { font-size: 15px; margin: 32px 0 10px; }
+
+      ol, ul { margin: 0; padding-left: 20px; color: var(--muted); }
+      li { margin-bottom: 8px; }
+      li strong { color: var(--text); font-weight: 600; }
+
+      a.inline { color: var(--accent); }
+
+      footer {
+        margin-top: 40px;
+        color: #6c6c7a;
+        font-size: 13px;
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true">
+          <circle cx="26" cy="26" r="26" fill="#1ed760" />
+          <g stroke="#04150a" stroke-width="4" stroke-linecap="round" fill="none">
+            <path d="M15 21c7-2 14-1 21 2" />
+            <path d="M17 28c6-1 12 0 17 3" />
+            <path d="M19 35c5-1 9 0 13 2" />
+          </g>
+        </svg>
+        <div>
+          <h1>Spotifit</h1>
+          <p class="tagline">Musique, playlists et paroles, sur Android et sur ordinateur.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Android</h2>
+        <p class="meta">
+          Version <span id="version">2.4.3</span> ·
+          <span id="size">6,6 Mo</span> ·
+          fichier APK
+        </p>
+        <a
+          class="button"
+          id="download"
+          href="https://github.com/valtapp/spotifit-download/releases/download/android-2.4.3/spotifit-android.apk"
+          download
+        >
+          Télécharger l'APK
+        </a>
+        <p class="sum">sha256 : <span id="sha">859755f14b794e13b2634828290752788e6b3e84fdb5d03d9332c06c8aa27d64</span></p>
+      </section>
+
+      <h3>Installer</h3>
+      <ol>
+        <li>Appuie sur <strong>Télécharger l'APK</strong>.</li>
+        <li>Ouvre le fichier dans la barre de notifications.</li>
+        <li>Si Android demande l'autorisation, accepte <strong>Installer des applications inconnues</strong> pour ton navigateur.</li>
+        <li>Appuie sur <strong>Installer</strong>, puis ouvre Spotifit.</li>
+      </ol>
+
+      <h3>Mises à jour</h3>
+      <ul>
+        <li>Spotifit lit <a class="inline" href="spotifit-release.json">spotifit-release.json</a> à chaque démarrage.</li>
+        <li>Si une version plus récente existe, l'application la télécharge et ouvre l'installateur Android.</li>
+        <li>Rien à faire à la main : garde simplement l'application installée.</li>
+      </ul>
+
+      <h3>Ordinateur</h3>
+      <ul>
+        <li>Windows, macOS et Linux : <a class="inline" href="https://valtapp.github.io/nartya-updates/">valtapp.github.io/nartya-updates</a>.</li>
+      </ul>
+
+      <footer>
+        Spotifit — site de téléchargement. Les fichiers APK ne viennent pas du Play Store.
+      </footer>
+    </main>
+
+    <script>
+      fetch("spotifit-release.json", { cache: "no-store" })
+        .then(function (response) { return response.ok ? response.json() : null; })
+        .then(function (release) {
+          if (!release) return;
+          if (release.androidVersion) document.getElementById("version").textContent = release.androidVersion;
+          if (release.androidSizeMb) document.getElementById("size").textContent = String(release.androidSizeMb).replace(".", ",") + " Mo";
+          if (release.androidSha256) document.getElementById("sha").textContent = release.androidSha256;
+          if (release.androidUrl) document.getElementById("download").setAttribute("href", release.androidUrl);
+        })
+        .catch(function () {});
+    </script>
+  </body>
+</html>
