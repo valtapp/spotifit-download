@@ -1,11 +1,11 @@
 {
-  "version": "2.4.9",
+  "version": "2.5.0",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T21:00:00.000Z",
-  "notes": "Spotifit Android 2.4.9 : l'onglet Compte apparait dans Reglages, avec le bouton Continuer avec Google. La session reste ouverte d'un lancement a l'autre, le nom et l'adresse du compte s'affichent, et un bouton Se deconnecter ferme la session.",
-  "androidVersion": "2.4.9",
-  "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.4.9/spotifit-android.apk",
+  "releasedAt": "2026-12-14T21:12:00.000Z",
+  "notes": "Spotifit Android 2.5.0 : corrige l'accueil vide. Un compte non connecte lit maintenant les classements publics de l'api, au lieu d'une recherche locale qui ne renvoyait rien. Un appui long sur le message d'erreur d'accueil affiche le statut et le code reels de chaque requete.",
+  "androidVersion": "2.5.0",
+  "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.5.0/spotifit-android.apk",
   "androidSizeMb": 6.9,
-  "androidSha256": "ffec5cd8c7f92d326b69ab13eb94464b72193559e89ff83eb6f7c432c63b13ee",
-  "androidSize": 6946874
+  "androidSha256": "8274df3a0f7e82dbf784cb7b1952883a338f29749ac80fc16f3ed464bdcd5f42",
+  "androidSize": 6947441
 }
