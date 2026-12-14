@@ -1,10 +1,10 @@
 {
-  "version": "2.4.3",
+  "version": "2.3.0",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T09:25:00.000Z",
-  "notes": "Spotifit Android 2.4.3 : corrige l'ecran noir au demarrage. L'application se met a jour depuis ce site.",
-  "androidVersion": "2.4.3",
-  "androidUrl": "https://github.com/valtapp/spotifit-download/releases/download/android-2.4.3/spotifit-android.apk",
+  "releasedAt": "2026-12-14T09:48:00.000Z",
+  "notes": "Spotifit Android 2.4.4 : les favoris restent enregistrés après un redémarrage.",
+  "androidVersion": "2.4.4",
+  "androidUrl": "https://github.com/valtapp/spotifit-download/releases/download/android-2.4.4/spotifit-android.apk",
   "androidSizeMb": 6.6,
-  "androidSha256": "c6e1c490eba7903ca944f25d3eb31deb6342c523b56dc957528f3190e73d813f"
+  "androidSha256": "f81d83a09d11b643c2fbc77d918182c473e6b0e0e845aae55aea9cd1a6d97d6c"
 }
