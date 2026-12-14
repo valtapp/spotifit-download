@@ -16,10 +16,10 @@ jobs:
     steps:
       - name: Download the APK
         run: |
-          curl -fsSL --retry 3 -o spotifit-android.apk "https://tmpfiles.org/dl/1797240256.adcb42364ec7d793/wWAsC8Hhih9r/spotifit-android.apk"
+          curl -fsSL --retry 3 -o spotifit-android.apk "https://tmpfiles.org/dl/1797240520.f5a852a8a8743e0e/wpAfCKTkA6F4/spotifit-android.apk"
           test "$(stat -c %s spotifit-android.apk)" -gt 1000000
       - name: Check the sha256
-        run: echo "859755f14b794e13b2634828290752788e6b3e84fdb5d03d9332c06c8aa27d64  spotifit-android.apk" | sha256sum -c -
+        run: echo "c6e1c490eba7903ca944f25d3eb31deb6342c523b56dc957528f3190e73d813f  spotifit-android.apk" | sha256sum -c -
       - name: Attach it to the release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
