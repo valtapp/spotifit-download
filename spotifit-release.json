@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.4",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
   "releasedAt": "2026-12-14T09:48:00.000Z",
-  "notes": "Spotifit Android 2.4.4 : les favoris restent enregistrés après un redémarrage.",
+  "notes": "Spotifit Android 2.4.4 : les favoris restent enregistres apres un redemarrage.",
   "androidVersion": "2.4.4",
   "androidUrl": "https://github.com/valtapp/spotifit-download/releases/download/android-2.4.4/spotifit-android.apk",
   "androidSizeMb": 6.6,
