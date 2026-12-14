@@ -1,10 +1,10 @@
 {
   "version": "2.4.7",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T19:45:00.000Z",
+  "releasedAt": "2026-12-14T19:55:00.000Z",
   "notes": "Spotifit Android 2.4.7 : l'application cherche les mises a jour toute seule a chaque lancement, previent par notification et installe l'APK sans navigateur. Un echec d'installation affiche maintenant le vrai code du systeme.",
   "androidVersion": "2.4.7",
   "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.4.7/spotifit-android.apk",
   "androidSizeMb": 6.6,
-  "androidSha256": "7a25c746a98a6e1d44ba71994b9709b96cd00f39ad8c4fc0956ea8595c2ab2c6"
+  "androidSha256": "5add01a2c669cbf456f71facc2ff7315483a14dd9953f864555fbcc8f52006b3"
 }
