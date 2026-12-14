@@ -1,10 +1,10 @@
 {
-  "version": "2.4.5",
+  "version": "2.4.6",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T17:37:00.000Z",
-  "notes": "Spotifit Android 2.4.5 : les reglages sont refaits pour le telephone. Desinstallez la 2.4.4 une seule fois : la cle de signature a change.",
-  "androidVersion": "2.4.5",
-  "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.4.5/spotifit-android.apk",
+  "releasedAt": "2026-12-14T18:42:00.000Z",
+  "notes": "Spotifit Android 2.4.6 : les pages de reglages sont refaites pour le telephone. Une ligne par option, separateurs fins, selecteurs qui ne debordent plus.",
+  "androidVersion": "2.4.6",
+  "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.4.6/spotifit-android.apk",
   "androidSizeMb": 6.6,
-  "androidSha256": "f4252c58adcc62eebf5534acccd82cd1f71c727101fa069336702813c39f0eb5"
+  "androidSha256": "54a7da0da5a6e5da041109c9466447c11764af7764ea48502a2678f7cea2c2f5"
 }
