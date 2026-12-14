@@ -1,10 +1,10 @@
 {
-  "version": "2.4.4",
+  "version": "2.4.5",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T09:48:00.000Z",
-  "notes": "Spotifit Android 2.4.4 : les favoris restent enregistres apres un redemarrage.",
-  "androidVersion": "2.4.4",
-  "androidUrl": "https://github.com/valtapp/spotifit-download/releases/download/android-2.4.4/spotifit-android.apk",
+  "releasedAt": "2026-12-14T17:37:00.000Z",
+  "notes": "Spotifit Android 2.4.5 : les reglages sont refaits pour le telephone. Desinstallez la 2.4.4 une seule fois : la cle de signature a change.",
+  "androidVersion": "2.4.5",
+  "androidUrl": "https://github.com/valtapp/Spotifit/releases/download/android-2.4.5/spotifit-android.apk",
   "androidSizeMb": 6.6,
-  "androidSha256": "f81d83a09d11b643c2fbc77d918182c473e6b0e0e845aae55aea9cd1a6d97d6c"
+  "androidSha256": "f4252c58adcc62eebf5534acccd82cd1f71c727101fa069336702813c39f0eb5"
 }
