@@ -1,11 +1,11 @@
 {
-  "version": "2.5.1",
+  "version": "2.5.2",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-14T21:49:24.000Z",
-  "notes": "Spotifit Android 2.5.1.",
-  "androidVersion": "2.5.1",
-  "androidUrl": "https://github.com/valtapp/nartya-updates/releases/download/spotifit-android-v2.5.1/spotifit-android.apk",
-  "androidSizeMb": 6.9,
-  "androidSha256": "ac9b6a4a3ec82eb34f90a7d4ddc5b36f667d74643b0f73ee07e1448e1bb75fa6",
-  "androidSize": 6948186
+  "releasedAt": "2026-12-15T06:31:52.000Z",
+  "notes": "Spotifit Android 2.5.2 : bouton favori corrigé, message d'erreur réel si l'enregistrement échoue, minuteur de veille dans le menu du lecteur (5 à 60 min ou fin de la piste, temps restant discret, annulation), et bouton retour Android qui revient à l'écran précédent partout.",
+  "androidVersion": "2.5.2",
+  "androidUrl": "https://github.com/valtapp/nartya-updates/releases/download/spotifit-android-v2.5.2/spotifit-android.apk",
+  "androidSizeMb": 7.0,
+  "androidSha256": "5ef93d05d0fb2a784a8dad59b4602e16f3838ae8f7bcd9e168b09298a7c22927",
+  "androidSize": 6951159
 }
