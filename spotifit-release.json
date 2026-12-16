@@ -1,17 +1,17 @@
 {
-  "version": "2.5.5",
+  "version": "2.5.7",
   "websiteUrl": "https://valtapp.github.io/spotifit-download/",
-  "releasedAt": "2026-12-16T19:28:35.000Z",
+  "releasedAt": "2026-12-16T19:31:32.000Z",
   "notes": "Synchronisation des favoris et des playlists entre Android et ordinateur via le compte Google.",
   "androidVersion": "2.5.7",
   "androidUrl": "https://github.com/valtapp/nartya-updates/releases/download/spotifit-android-v2.5.7/spotifit-android.apk",
   "androidSizeMb": 7.0,
   "androidSha256": "1bcbff1942446db8d7b728124efd083b6e47bfac9fc02e11a3f6c892901daf48",
   "androidSize": 6967110,
-  "windowsVersion": "2.5.5",
-  "windowsUrl": "https://github.com/valtapp/nartya-updates/releases/download/spotifit-v2.5.5/Spotifit-Setup-2.5.5.exe",
-  "windowsSize": 159024788,
-  "windowsSha256": "e231a48bcf9f5df48c7d5433c08764f77663dcf4c91d23479116a80f89fc44e3",
+  "windowsVersion": "2.5.7",
+  "windowsUrl": "https://github.com/valtapp/nartya-updates/releases/download/spotifit-v2.5.7/Spotifit-Setup-2.5.7.exe",
+  "windowsSize": 159027095,
+  "windowsSha256": "6c78a4f9332846039758e9928fefad7e95c2110ad203c9c8506db0ba25e727b0",
   "sizeMb": 159,
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }
